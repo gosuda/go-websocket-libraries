@@ -3428,5 +3428,40 @@
     "LatencyMs": 20.07452835144232,
     "Timestamp": "2026-11-25T11:40:26.124231157Z",
     "Version": "v1.8.15"
+  },
+  {
+    "LibraryName": "gorilla/websocket",
+    "ThroughputMBps": 570.1796875,
+    "LatencyMs": 13.572878615568008,
+    "Timestamp": "2026-11-30T12:18:50.589917367Z",
+    "Version": "v1.5.3"
+  },
+  {
+    "LibraryName": "lxzan/gws",
+    "ThroughputMBps": 727.05625,
+    "LatencyMs": 10.710278606366426,
+    "Timestamp": "2026-11-30T12:18:50.589917367Z",
+    "Version": "v1.10.2"
+  },
+  {
+    "LibraryName": "gobwas/ws",
+    "ThroughputMBps": 253.0296875,
+    "LatencyMs": 30.695193869296464,
+    "Timestamp": "2026-11-30T12:18:50.589917367Z",
+    "Version": "v1.5.0"
+  },
+  {
+    "LibraryName": "lesismal/nbio",
+    "ThroughputMBps": 252.7203125,
+    "LatencyMs": 30.677314348248125,
+    "Timestamp": "2026-11-30T12:18:50.589917367Z",
+    "Version": "v1.7.2"
+  },
+  {
+    "LibraryName": "coder/websocket",
+    "ThroughputMBps": 205.1578125,
+    "LatencyMs": 37.81240432289167,
+    "Timestamp": "2026-11-30T12:18:50.589917367Z",
+    "Version": "v1.8.15"
   }
 ]
